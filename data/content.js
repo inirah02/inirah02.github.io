@@ -17,6 +17,42 @@
 /* ---------- NEWS / LATEST ---------- */
 const NEWS = [
   {
+    date: "Nov 2026",
+    category: "Service",
+    title: "Completed peer review for NeurIPS Med-Reasoner",
+    desc: "Received a Certificate of Appreciation on November 28 for reviewing submissions to the NeurIPS 2026 workshop on medical reasoning with vision-language foundation models.",
+    link: "https://med-reasoner.github.io/neurips2026/",
+    linkLabel: "View workshop"
+  },
+  {
+    date: "Nov 2026",
+    category: "Speaking",
+    title: "Invited to speak at the Devin AI Mixer",
+    desc: "Received a speaking invitation for Cognition's Devin AI Mixer in Bengaluru on November 28.",
+    link: "https://techsnap.in/events/devin-ai-mixer-bengaluru-9cdc40ca",
+    linkLabel: "View event"
+  },
+  {
+    date: "Nov 2026",
+    category: "Research",
+    title: "Invention disclosure filed at Georgia Tech",
+    desc: "An invention disclosure was filed for work from my precision oncology research at Georgia Tech."
+  },
+  {
+    date: "Nov 2026",
+    category: "Writing",
+    title: "Wrote scripts for brand partnerships",
+    desc: "Wrote creator-led campaign scripts for Akamai Cloud and OpenAI through my work with Illuminate AI."
+  },
+  {
+    date: "Nov 2026",
+    category: "Service",
+    title: "Invited to review for the AAAI NeuroAI workshop",
+    desc: "Invited to serve as a reviewer for NeuroAI 2.0, an AAAI 2027 workshop at the intersection of neuroscience and artificial intelligence.",
+    link: "https://aaai.org/conference/aaai/aaai-27/workshop-program/",
+    linkLabel: "View workshop program"
+  },
+  {
     date: "Oct 2026",
     category: "Publication",
     title: "Paper published in the ACM Digital Library",
@@ -211,7 +247,8 @@ const EXPERIENCES = [
     bullets: [
       "Researching patient-specific precision oncology from blood metabolomics, with focus on cancer drug-response heterogeneity.",
       "Problem space: how an individual patient's metabolomic state can inform interpretable therapeutic hypotheses beyond population-level standard-of-care decisions.",
-      "Domain focus: blood metabolomics, cancer systems biology, and personalized drug prediction."
+      "Domain focus: blood metabolomics, cancer systems biology, and personalized drug prediction.",
+      "An invention disclosure related to this research was filed in November 2026."
     ],
     tags: ["Precision Oncology", "Blood Metabolomics", "Cancer Systems Biology"]
   },
@@ -244,6 +281,7 @@ const EXPERIENCES = [
     location: "Remote",
     bullets: [
       "Designing and implementing content plans aligned with audience preferences and platform analytics.",
+      "Write scripts for creator-led brand partnerships, including campaigns for Akamai Cloud and OpenAI.",
       "Co-author of Breakdown the BMC: AI Innovator's Playbook (biweekly deep-dives on niche AI startups).",
       "Features to date: Mirage.ai, Bucket Robotics, Lighthouz AI, Helfie.AI, Felafax, KubeAI."
     ],
@@ -485,6 +523,7 @@ const PROJECTS = [
 
 /* ---------- TALKS ---------- */
 const TALKS = [
+  { cat: "guest", date: "Nov 2026", title: "Devin AI Mixer Bengaluru", event: "Speaking invitation · Cognition (Devin)", location: "Bengaluru", desc: "Invited to speak at the November 28 mixer for AI builders, founders, and engineers.", link: "https://techsnap.in/events/devin-ai-mixer-bengaluru-9cdc40ca", linkLabel: "View event" },
   // Keynotes
   { cat: "conference", date: "2026", title: "Changelogs Are Not Enough: Writing Community Memory for Kubernetes", event: "IndiaFOSS 2026 · Documentation & Technical Writing", location: "IndiaFOSS · FOSS United", desc: "Approved lightning talk on Last Week in Kubernetes Development, editorial judgment in fast-moving FOSS projects, and technical writing as an open-source contribution path.", link: "https://www.youtube.com/live/KNKAi9dfZxA?t=5741", linkLabel: "Watch recording", secondaryLink: "https://fossunited.org/c/indiafoss/2026/cfp/76r6ku6p9h", secondaryLinkLabel: "View acceptance" },
   { cat: "conference", date: "2026", title: "Unused Is Not a Kubernetes Field: Platform Hygiene Is Not Cleanup", event: "IndiaFOSS 2026 · Cloud & DevOps", location: "IndiaFOSS · FOSS United", desc: "Approved lightning talk on safer cloud-native hygiene workflows: Capture, Detect, Classify, Prove, Act, with Kubernetes, GitOps, policy-as-code, observability, and rollback-aware cleanup patterns.", link: "https://www.youtube.com/live/7ChxYYjlvpc?t=9595", linkLabel: "Watch recording", secondaryLink: "https://fossunited.org/c/indiafoss/2026/cfp/f4pdfg9qvh", secondaryLinkLabel: "View acceptance" },
@@ -543,7 +582,8 @@ const WRITING = [
 
 /* ---------- COMMUNITY (orgs, editorial, open source, service) ---------- */
 const COMMUNITY = [
-  { role: "Nominated Reviewer", org: "Med-Reasoner 2026 · NeurIPS Workshop", date: "2026", desc: "Nominated by the program chair committee to review work at the intersection of medical reasoning and AI research." },
+  { role: "Reviewer", org: "Med-Reasoner 2026 · NeurIPS Workshop", date: "2026", desc: "Reviewed submissions on medical reasoning with vision-language foundation models." },
+  { role: "Invited Reviewer", org: "NeuroAI 2.0 · AAAI Workshop", date: "2027", desc: "Invited to review submissions at the intersection of neuroscience and AI." },
   { role: "Program Committee Member", org: "AAAI/ACM AIES 2026", date: "2026", desc: "Reviewed interdisciplinary submissions at the intersection of AI systems, ethics, governance, privacy, hallucination, and societal impact." },
   { role: "Reviewer", org: "ICLR 2026 · MemAgents Workshop", date: "2026", desc: "Reviewed workshop submissions on memory-augmented agents, LLM systems, and agentic AI architectures." },
   { role: "Reviewer", org: "GopherCon US 2026", date: "2026", desc: "Reviewed technical proposals in Go, cloud-native systems, and developer tooling." },
@@ -575,7 +615,7 @@ const MENTORING = [
 /* ---------- ACHIEVEMENTS ---------- */
 const ACHIEVEMENTS = [
   { cat: "Speaking",     title: "IndiaFOSS 2026 · Two Talk Acceptances", desc: "Two approved IndiaFOSS 2026 lightning talks: <a href=\"https://fossunited.org/c/indiafoss/2026/cfp/76r6ku6p9h\" target=\"_blank\" rel=\"noopener\">Changelogs Are Not Enough: Writing Community Memory for Kubernetes</a> and <a href=\"https://fossunited.org/c/indiafoss/2026/cfp/f4pdfg9qvh\" target=\"_blank\" rel=\"noopener\">Unused Is Not a Kubernetes Field: Platform Hygiene Is Not Cleanup</a>." },
-  { cat: "Service",      title: "Med-Reasoner 2026 · NeurIPS Reviewer Nomination", desc: "Nominated by the program chair committee to serve as a reviewer for Med-Reasoner 2026, a NeurIPS workshop on medical reasoning and AI research." },
+  { cat: "Service",      title: "Med-Reasoner 2026 · NeurIPS Reviewer Recognition", desc: "Received a Certificate of Appreciation for completed peer-review service." },
   { cat: "ACM",          title: "ACM Professional Membership", desc: "Offered complimentary professional membership by the Association for Computing Machinery in recognition of ACM author contributions across SIGSOFT ISSTA, Interactive Health, and ACM-W womENcourage." },
   { cat: "KubeCon",      title: "KubeCon + CloudNativeCon North America 2026 Speaker", desc: "Accepted to speak at <a href=\"https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/\" target=\"_blank\" rel=\"noopener\">KubeCon + CloudNativeCon North America 2026</a> in Salt Lake City, Utah, November 9-12, with <strong>Restart &ne; Recovery: Kubernetes Meets Stateful Inference</strong>." },
   { cat: "IBM",          title: "Featured by official IBM channels", desc: "Featured by IBM's official Life at IBM / IBM Careers social channels for early-career work and internship storytelling. <a href=\"https://www.linkedin.com/posts/ibm_lifeatibm-ibmcareers-internship-activity-7490625159029088257-hpjT?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAACh4uQEBshsTICdUfKtnp7aV6o7ENTB0qk0\" target=\"_blank\" rel=\"noopener\">LinkedIn</a> · <a href=\"https://www.instagram.com/p/Dbn2EoKk3uT/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==\" target=\"_blank\" rel=\"noopener\">Instagram</a>." },
