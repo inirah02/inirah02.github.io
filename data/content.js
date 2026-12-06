@@ -40,9 +40,9 @@ const NEWS = [
   },
   {
     date: "Nov 2026",
-    category: "Writing",
-    title: "Wrote scripts for brand partnerships",
-    desc: "Wrote creator-led campaign scripts for Akamai Cloud and OpenAI through my work with Illuminate AI."
+    category: "Partnerships",
+    title: "Led brand collaborations at Illuminate AI",
+    desc: "Collaborated with AWS, Alteryx, LinkedIn, Okta, Akamai Cloud, and OpenAI on creator-led campaigns through Illuminate AI."
   },
   {
     date: "Nov 2026",
@@ -281,7 +281,7 @@ const EXPERIENCES = [
     location: "Remote",
     bullets: [
       "Designing and implementing content plans aligned with audience preferences and platform analytics.",
-      "Write scripts for creator-led brand partnerships, including campaigns for Akamai Cloud and OpenAI.",
+      "Lead brand partnerships and shape campaign narratives for collaborators including AWS, Alteryx, LinkedIn, Okta, Akamai Cloud, and OpenAI.",
       "Co-author of Breakdown the BMC: AI Innovator's Playbook (biweekly deep-dives on niche AI startups).",
       "Features to date: Mirage.ai, Bucket Robotics, Lighthouz AI, Helfie.AI, Felafax, KubeAI."
     ],
