@@ -17,9 +17,9 @@
 /* ---------- NEWS / LATEST ---------- */
 const NEWS = [
   {
-    date: "Dec 11, 2026",
+    date: "Dec 2026",
     category: "Research",
-    title: "First-author paper accepted at Cog2Soc",
+    title: "First-author paper accepted at AAAI",
     desc: "My first-author paper, “Task Symmetry and Gating in Models of Human Bandit Choices,” was accepted for presentation at the Cog2Soc Bridge at the 2027 AAAI Conference on Artificial Intelligence."
   },
   {
@@ -375,7 +375,7 @@ const EXPERIENCES = [
 const RESEARCH = [
   {
     venue: "Cog2Soc Bridge at AAAI 2027",
-    date: "Dec 11, 2026",
+    date: "Dec 2026",
     title: "Task Symmetry and Gating in Models of Human Bandit Choices",
     summary: "First author (independent researcher). Accepted for in-person presentation at the Cog2Soc Bridge at the 2027 AAAI Conference on Artificial Intelligence.",
     status: "Accepted · In-person presentation",
